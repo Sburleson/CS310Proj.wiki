@@ -1,0 +1,1 @@
+Simon worked on creating an ERD model to get a rough base for the data model.
